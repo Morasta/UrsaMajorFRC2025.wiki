@@ -5,6 +5,9 @@
 3. Write code on laptop
   3a. Add code to controller/robot
 4. Publish/Push branch to GitHub
-5. Pull request (pr) into "main" (or otw)
+5. Pull request (pr) into "main" (or own)
 
 ## **_CLEAN UP_**
+
+1. Delete change branch
+2. Pull/update "main"
