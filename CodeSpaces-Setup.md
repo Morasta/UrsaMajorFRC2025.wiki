@@ -18,7 +18,7 @@
 }
 ```
 
-```
+```JSON
 {
     "image": "mcr.microsoft.com/devcontainers/universal:2",
     "postCreateCommand": "cd /opt && wget 'https://github.com/wpilibsuite/vscode-wpilib/releases/download/v2025.1.1/vscode-wpilib-2025.1.1.vsix'",
