@@ -17,6 +17,17 @@
     }
 }
 ```
+
+{
+    "image": "mcr.microsoft.com/devcontainers/universal:2",
+    "postCreateCommand": "cd /opt && wget 'https://github.com/wpilibsuite/vscode-wpilib/releases/download/v2025.1.1/vscode-wpilib-2025.1.1.vsix'",
+    "features": {},
+    "customizations": {
+        "vscode": {
+        "extensions": ['/opt/vscode-wpilib-2025.1.1.vsix',"vscjava.vscode-java-pack","vscjava.vscode-gradle"]
+        }
+    }
+}
 7. VSCode will ask to reload the space, click yes and wait. It will need to download many things which will take several minutes.
 8. Complete set up as normal
 
