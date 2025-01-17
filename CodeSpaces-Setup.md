@@ -16,7 +16,7 @@
               }
           }
        }
-   ```
+       ```
 1. VSCode will ask to reload the space, click yes and wait. It will need to download many things which will take several minutes.
 1. Complete set up as normal
 
