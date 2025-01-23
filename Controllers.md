@@ -1,4 +1,4 @@
-# _**Controllers**_ # 
+# _**What each button of the Logitech gamepad f310 does**_ # 
 
 ## diagram of the Logitech gamepad f310 ##  
 
