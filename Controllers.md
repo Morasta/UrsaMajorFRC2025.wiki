@@ -1,5 +1,6 @@
+
+
 # _**What each button of the Logitech gamepad f310 does**_ # 
 
-## diagram of the Logitech gamepad f310 ##  
+![controlller drawio](https://github.com/user-attachments/assets/99517cd8-0755-473d-b785-26c036cf8e7d)
 
-![Untitled Diagram drawio](https://github.com/user-attachments/assets/87ffb57a-6c89-495a-802c-b63c589f9963)
