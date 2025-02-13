@@ -12,6 +12,9 @@
   - [Best Practices](https://www.chiefdelphi.com/t/command-based-best-practices-for-2025-community-feedback/465602/225?page=11)
 - [Structuring a Command-Based Robot Project](https://docs.wpilib.org/en/stable/docs/software/commandbased/structuring-command-based-project.html)
 - [Chief Delphi - Command Scheduler Loop Overrun](https://www.chiefdelphi.com/t/command-scheduler-loop-overrun-causes-and-remedies/457999/4)
+#### FRC 0-to-Autonomous
+- [Example Code](https://github.com/SeanSun6814/FRC0ToAutonomous/blob/master/%235%20Command-Based%20Robot/Physical%20Robot%20Code/Command-Based-Robot/src/main/java/frc/robot/RobotContainer.java)
+- [YouTube Series](https://www.youtube.com/watch?v=ihO-mw_4Qpo)
 
 ### Software
 - [WPILib Releases](https://github.com/wpilibsuite/allwpilib/releases/)
@@ -34,3 +37,4 @@
 
 ## Troubleshooting and Errors
 - [DifferentialDrive Output not updated often enough](https://www.chiefdelphi.com/t/getting-differentialdrive-output-not-updated-often-enough/406821)
+- [Slew Rate Limiter is slow](https://www.chiefdelphi.com/t/slew-rate-limiter-inital-acceleration-is-slow/406387/6)
