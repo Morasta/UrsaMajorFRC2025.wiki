@@ -9,6 +9,7 @@
 
 ### Classes and Design
 - [What is Command-Based Programming?](https://docs.wpilib.org/en/stable/docs/software/commandbased/what-is-command-based.html)
+  - [Best Practices](https://www.chiefdelphi.com/t/command-based-best-practices-for-2025-community-feedback/465602/225?page=11)
 - [Structuring a Command-Based Robot Project](https://docs.wpilib.org/en/stable/docs/software/commandbased/structuring-command-based-project.html)
 - [Chief Delphi - Command Scheduler Loop Overrun](https://www.chiefdelphi.com/t/command-scheduler-loop-overrun-causes-and-remedies/457999/4)
 
