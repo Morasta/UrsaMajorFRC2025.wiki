@@ -16,10 +16,18 @@
 
 ### Controller Mapping
 - [Chief Delphi - Controller Mapping Issues](https://www.chiefdelphi.com/t/controller-mapping-issues/455030)
+- [CommandXboxController Class](https://github.wpilib.org/allwpilib/docs/release/java/edu/wpi/first/wpilibj2/command/button/CommandXboxController.html)
+#### Triggers
+- [Trigger Bindings](https://docs.wpilib.org/en/stable/docs/software/commandbased/binding-commands-to-triggers.html)
 
 ### Examples
 - [WPILib MecanumControllerCommand Example Source](https://github.com/wpilibsuite/allwpilib/tree/main/wpilibjExamples/src/main/java/edu/wpi/first/wpilibj/examples/mecanumcontrollercommand)
 - [Crescendo-2024 - Command Based Robot](https://github.com/frc-emotion/Crescendo-2024/blob/main/src/main/java/frc/robot/Robot.java)
+#### Commands and Subsystems
+- [Intake Subsystem & Command Example](https://docs.wpilib.org/en/stable/docs/software/commandbased/organizing-command-based.html)
+- [Running Actions](https://docs.wpilib.org/en/stable/docs/software/commandbased/commands.html)
+- [Commands API](https://robotpy.readthedocs.io/projects/commands-v2/en/stable/commands2.html)
+- [Command Compositions](https://docs.wpilib.org/en/stable/docs/software/commandbased/command-compositions.html)
 
 ## Troubleshooting and Errors
 - [DifferentialDrive Output not updated often enough](https://www.chiefdelphi.com/t/getting-differentialdrive-output-not-updated-often-enough/406821)
