@@ -5,6 +5,7 @@
   - [Config Options Discussion](https://www.chiefdelphi.com/t/frc-blog-new-radios-at-2024-first-championship/447417/628)
 
 ### General Coding
+- [A guide to getting started with coding](https://docs.wpilib.org/en/stable/index.html)
 - [Learning Java](https://dev.java/learn/). Notable sections:
   - Getting Started with Java
   - Classes and Objects
