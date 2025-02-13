@@ -8,6 +8,7 @@
   - [Reflection](https://www.oracle.com/technical-resources/articles/java/javareflection.html)
 
 ### Classes and Design
+- [What is Command-Based Programming?](https://docs.wpilib.org/en/stable/docs/software/commandbased/what-is-command-based.html)
 - [Structuring a Command-Based Robot Project](https://docs.wpilib.org/en/stable/docs/software/commandbased/structuring-command-based-project.html)
 - [Chief Delphi - Command Scheduler Loop Overrun](https://www.chiefdelphi.com/t/command-scheduler-loop-overrun-causes-and-remedies/457999/4)
 
@@ -17,6 +18,7 @@
 ### Controller Mapping
 - [Chief Delphi - Controller Mapping Issues](https://www.chiefdelphi.com/t/controller-mapping-issues/455030)
 - [CommandXboxController Class](https://github.wpilib.org/allwpilib/docs/release/java/edu/wpi/first/wpilibj2/command/button/CommandXboxController.html)
+- [Vexcode Mecanum Wheels (not FRC-specific, don't use this code)](https://www.vexforum.com/t/vexcode-mecanum-wheel-program/68482/2)
 #### Triggers
 - [Trigger Bindings](https://docs.wpilib.org/en/stable/docs/software/commandbased/binding-commands-to-triggers.html)
 
