@@ -18,7 +18,7 @@
 ### Controller Mapping
 - [Chief Delphi - Controller Mapping Issues](https://www.chiefdelphi.com/t/controller-mapping-issues/455030)
 - [CommandXboxController Class](https://github.wpilib.org/allwpilib/docs/release/java/edu/wpi/first/wpilibj2/command/button/CommandXboxController.html)
-- [Vexcode Mecanum Wheels (not FRC-specific, don't use this code)](https://www.vexforum.com/t/vexcode-mecanum-wheel-program/68482/2)
+- [Vexcode Mecanum Wheels](https://www.vexforum.com/t/vexcode-mecanum-wheel-program/68482/2)(not FRC-specific, don't use this code)
 #### Triggers
 - [Trigger Bindings](https://docs.wpilib.org/en/stable/docs/software/commandbased/binding-commands-to-triggers.html)
 
