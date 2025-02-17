@@ -1,0 +1,3 @@
+## Drive Trains and Communication
+- **PWM**: the roborio talks directly to a motor controller and tells it how much power to give the motor (and the direction). Think a phone call to one person.
+- **CAN**: all of the motor controllers and roborio are connected together. It's a conference call. The roborio broadcasts all messages over the network, but uses the ID's/names of the motors. Roborio says: "Dave, I need you to give your motor this amount of power." Whichever motor "Dave" is, recognizes the roborio sent a message for him and acts on it. The others pieces on the CAN bus ignore it. 
