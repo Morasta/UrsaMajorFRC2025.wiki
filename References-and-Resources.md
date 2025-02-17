@@ -48,7 +48,7 @@
 - [Running Actions](https://docs.wpilib.org/en/stable/docs/software/commandbased/commands.html)
 - [Commands API](https://robotpy.readthedocs.io/projects/commands-v2/en/stable/commands2.html)
 - [Command Compositions](https://docs.wpilib.org/en/stable/docs/software/commandbased/command-compositions.html)
-#### 
+#### Poses and Positioning
 - [Arm positioning using encoders](https://www.chiefdelphi.com/t/programming-arm-states-java-command-based/429249/7)
 
 ## Troubleshooting and Errors
