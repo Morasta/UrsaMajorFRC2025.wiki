@@ -2,6 +2,7 @@
 
 # _**What each button of the Logitech gamepad f310 does**_ # 
 ![Logitic f310 Claw Controls](https://github.com/user-attachments/assets/7b585607-687f-46ca-9c69-f124c83a518d)
+![Logitic f310 Drive Train](https://github.com/user-attachments/assets/52ff3823-b2f3-4222-9fad-aefc5edd6504)
 
 
 # _**Controls and Wheel Mapping**_ # 
