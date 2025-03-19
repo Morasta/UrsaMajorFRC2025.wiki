@@ -2,7 +2,8 @@
 ## Claw Controls
 ![Controller 2](https://github.com/user-attachments/assets/379843d2-a9bb-4a26-81aa-32f89912b2c7)
 ## Drive Train
-![controller](https://github.com/user-attachments/assets/3bf6d329-9473-4921-884f-45f8663c6b60)
+![DriveController-1 png (1)](https://github.com/user-attachments/assets/e612a01d-3e5b-4dd9-95c7-6ac041eb3d31)
+
 
 
 # _**Controls and Wheel Mapping**_  
