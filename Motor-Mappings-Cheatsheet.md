@@ -50,4 +50,4 @@
 ### Slide
 * port: `4`
 * motorController: `Spark`
-* brushed/brushless: `Brushed`
+* brushed/brushless: `Brushless`
