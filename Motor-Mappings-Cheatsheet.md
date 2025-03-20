@@ -36,12 +36,12 @@
 ## Claw/Intake Motors
 
 ### Claw Top
-* port: `8`
+* port: `10`
 * motorController: `Spark`
 * brushed/brushless: `Brushless`
 
 ### Claw Bottom
-* port: `10`
+* port: `8`
 * motorController: `Spark`
 * brushed/brushless: `Brushless`
 
