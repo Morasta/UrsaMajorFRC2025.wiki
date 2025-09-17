@@ -1,0 +1,1 @@
+Navigate to [FRC Game Tools](https://www.ni.com/en/support/downloads/drivers/download.frc-game-tools.html#553883) from NI, then login or create an account. Press download, and agree to the software license agreement after starting. Then install the NI Certificates Installer, and reboot to complete.
